@@ -1,0 +1,17 @@
+[project]
+authors = [{name = "Jil Chabaro", email = "jilchabaro@gmail.com"}]
+dependencies = []
+name = "pixi-pypi"
+requires-python = ">= 3.13"
+version = "0.1.0"
+
+[tool.pixi.workspace]
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[tool.pixi.dependencies]
+python = "3.13.*"
+
+[tool.pixi.pypi-dependencies]
+numpy = ">=2.5.0"
+pandas = ">=3.0.3"
